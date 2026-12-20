@@ -16,6 +16,9 @@ At work I automate e-commerce operations — marketplace XML feeds, stock & pric
 - [`sql-data-analysis`](https://github.com/lesbekm/sql-data-analysis) — T-SQL queries on AdventureWorks2022
 - [`food-order-streaming-dashboard`](https://github.com/lesbekm/food-order-streaming-dashboard) — Real-time food order dashboard
 
+**Open-source contributions**
+- [freellmapi](https://github.com/tashfeenahmed/freellmapi) — Kazakh dashboard locale ([#2523](https://github.com/tashfeenahmed/freellmapi/pull/2523)), completed Turkish ([#2524](https://github.com/tashfeenahmed/freellmapi/pull/2524)) and Russian ([#2525](https://github.com/tashfeenahmed/freellmapi/pull/2525)) translations
+
 **Tools:** Python · pandas · scikit-learn · SQL Server · Streamlit · Pillow · Google Apps Script · GitHub Actions · Claude Code
 
 **Languages:** 🇰🇿 Қазақша · 🇹🇷 Türkçe · 🇷🇺 Русский · 🇬🇧 English
